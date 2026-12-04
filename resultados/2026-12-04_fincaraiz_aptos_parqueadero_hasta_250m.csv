@@ -1,0 +1,89 @@
+municipio_busqueda,ciudad,barrio,precio,m2,hab,banos,parq,estado,antiguedad,estrato,admin,piso,tipo,publicado,url
+medellin,Medellín,San Antonio de Prado,215000000,48,2,1,1,Usado,1 a 8 años,3,$ 128.000,4,Apartamento,2026-09-07,https://www.fincaraiz.com.co/apartamento-en-venta-en-san-antonio-de-prado-medellin/194222651
+medellin,Medellín,Robledo,240000000,46,2,,1,Usado,1 a 8 años,3,,6,Apartamento,2026-11-20,https://www.fincaraiz.com.co/apartamento-en-venta-en-robledo-medellin/194639497
+medellin,Medellín,Robledo,245000000,53,3,2,1,Usado,1 a 8 años,3,,14,Apartamento,2025-07-11,https://www.fincaraiz.com.co/apartamento-en-venta-en-robledo-medellin/192629603
+medellin,Medellín,Primavera,220000000,49,3,2,1,Usado,1 a 8 años,3,$ 90.000,18,Apartamento,2024-09-20,https://www.fincaraiz.com.co/apartamento-en-venta-en-primavera-medellin/191455841
+medellin,Medellín,Provenza,4676600,62,1,2,1,Excelente estado,16 a 30 años,6,$ 523.400,13,Apartamento,2026-07-04,https://www.fincaraiz.com.co/apartamento-en-venta-en-provenza-medellin/193953970
+medellin,Medellín,El poblado,230000000,74,3,2,1,Usado,1 a 8 años,4,$ 301.000,,Apartamento,2024-09-07,https://www.fincaraiz.com.co/apartamento-en-venta-en-el-poblado-medellin/191345058
+medellin,Medellín,Robledo,233000000,52,3,2,1,,1 a 8 años,3,,,Apartamento,2024-01-22,https://www.fincaraiz.com.co/apartamento-en-venta-en-robledo-medellin/10481718
+medellin,Medellín,San Antonio de Prado,239900000,48,3,1,1,A estrenar,,3,$ 184.500,,Apartamento,2026-03-05,https://www.fincaraiz.com.co/apartamento-en-venta-en-san-antonio-de-prado-medellin/193468564
+medellin,Medellín,Robledo,230000000,50,3,2,1,Buen estado,16 a 30 años,,$ 176.221,,Apartamento,2026-12-03,https://www.fincaraiz.com.co/apartamento-en-venta-en-robledo-medellin/194700148
+medellin,Medellín,San Antonio de Prado,230000000,44,2,2,1,A estrenar,,3,$ 160.370,,Apartamento,2026-03-05,https://www.fincaraiz.com.co/apartamento-en-venta-en-san-antonio-de-prado-medellin/193468155
+medellin,Medellín,Robledo,250000000,50,2,1,1,Usado,,4,$ 250.000,,Apartamento,2026-09-29,https://www.fincaraiz.com.co/apartamento-en-venta-en-robledo-medellin/194330944
+medellin,Medellín,La candelaria,250000000,35,1,1,1,Buen estado,16 a 30 años,,,,Apartamento,2026-11-24,https://www.fincaraiz.com.co/apartamento-en-venta-en-la-candelaria-medellin/194651430
+medellin,Medellín,Robledo,220000000,42,3,1,1,Usado,,2,,5,Apartamento,2026-12-01,https://www.fincaraiz.com.co/apartamento-en-venta-en-robledo-medellin/194689807
+medellin,Medellín,Villa Nueva,250000000,42,1,1,1,Usado,1 a 8 años,4,$ 375.000,,Apartamento,2025-12-23,https://www.fincaraiz.com.co/apartamento-en-venta-en-villa-nueva-medellin/193229481
+medellin,Medellín,Robledo,245000000,53,3,2,1,Usado,9 a 15 años,3,,,Apartamento,2025-11-24,https://www.fincaraiz.com.co/apartamento-en-venta-en-robledo-medellin/193131950
+medellin,Medellín,Centro,230000000,42,1,1,1,Usado,,4,$ 405.000,7,Apartamento,2026-02-20,https://www.fincaraiz.com.co/apartamento-en-venta-en-centro-medellin/193421089
+medellin,Medellín,Centro,250000000,48,2,1,1,Usado,16 a 30 años,3,$ 174.000,4,Apartamento,2024-09-20,https://www.fincaraiz.com.co/apartamento-en-venta-en-centro-medellin/191455291
+medellin,Medellín,Los mangos,244000000,57,2,1,1,Usado,,100,,,Apartamento,2026-11-14,https://www.fincaraiz.com.co/apartamento-en-venta-en-los-mangos-medellin/194558845
+medellin,Medellín,Robledo,230000000,43,2,1,1,Usado,1 a 8 años,4,$ 130.000,,Apartamento,2026-05-25,https://www.fincaraiz.com.co/apartamento-en-venta-en-robledo-medellin/193795639
+medellin,Medellín,Bombona no.1,250000000,48.6,2,1,1,Usado,,3,,4,Apartamento,2024-12-13,https://www.fincaraiz.com.co/apartamento-en-venta-en-bombona-no1-medellin/191795362
+medellin,Medellín,San Antonio de Prado,220000000,40,2,1,1,A estrenar,,3,$ 150.000,,Apartamento,2026-03-05,https://www.fincaraiz.com.co/apartamento-en-venta-en-san-antonio-de-prado-medellin/193468805
+medellin,Medellín,Conquistadores,0,65,2,2,1,Usado,1 a 8 años,4,$ 588.500,,Apartamento,2026-11-20,https://www.fincaraiz.com.co/apartamento-en-venta-en-conquistadores-medellin/194637821
+medellin,Medellín,El Poblado,0,90,2,2,1,Excelente estado,9 a 15 años,6,$ 867.000,11,Apartamento,2026-05-25,https://www.fincaraiz.com.co/apartamento-en-venta-en-el-poblado-medellin/193792592
+bello,Bello,La Navarra,240000000,45,2,1,1,Usado,1 a 8 años,3,,4,Apartamento,2026-11-17,https://www.fincaraiz.com.co/apartamento-en-venta-en-la-navarra-bello/194571713
+bello,Bello,Santa ana,128000000,56.2,3,2,1,Usado,menor a 1 año,4,$ 264.140,14,Apartamento,2026-12-01,https://www.fincaraiz.com.co/apartamento-en-venta-en-santa-ana-bello/194687341
+bello,Bello,La Navarra,240000000,36,1,1,1,Buen estado,9 a 15 años,,$ 190.000,,Apartamento,2026-10-28,https://www.fincaraiz.com.co/apartamento-en-venta-en-la-navarra-bello/194468774
+bello,Bello,Alcala,230000000,48,2,1,1,Usado,16 a 30 años,3,,6,Apartamento,2024-09-20,https://www.fincaraiz.com.co/apartamento-en-venta-en-alcala-bello/191456375
+bello,Bello,El rosario,240000000,54,3,2,1,,1 a 8 años,2,,,Apartamento,2024-06-25,https://www.fincaraiz.com.co/apartamento-en-venta-en-el-rosario-bello/11009894
+bello,Bello,Bellavista,250000000,55,3,2,1,Usado,1 a 8 años,4,,18,Apartamento,2026-09-29,https://www.fincaraiz.com.co/apartamento-en-venta-en-bellavista-bello/194334429
+bello,Bello,Villas del sol,250000000,55,3,2,1,Usado,1 a 8 años,3,$ 205.000.000,11,Apartamento,2026-08-19,https://www.fincaraiz.com.co/apartamento-en-venta-en-villas-del-sol-bello/194134194
+bello,Bello,Bello,230000000,63,3,2,1,Usado,1 a 8 años,3,,5,Apartamento,2026-12-04,https://www.fincaraiz.com.co/apartamento-en-venta-en-bello/194706910
+bello,Bello,Villas del sol,220000000,49,2,1,1,Buen estado,9 a 15 años,,$ 2.300.000,,Apartamento,2026-06-18,https://www.fincaraiz.com.co/apartamento-en-venta-en-villas-del-sol-bello/193888977
+bello,Bello,Sector belvedere,235000000,37,1,1,1,Buen estado,1 a 8 años,,$ 168.000,,Apartamento,2026-09-09,https://www.fincaraiz.com.co/apartamento-en-venta-en-sector-belvedere-bello/194232091
+bello,Bello,Panamericano,248000000,50.77,1,2,1,Usado,1 a 8 años,3,$ 311.000,,Apartamento,2026-11-26,https://www.fincaraiz.com.co/apartamento-en-venta-en-panamericano-bello/194671346
+bello,Bello,Buenos aires,175000000,69,2,1,1,Excelente estado,menor a 1 año,2,,,Apartamento,2026-01-14,https://www.fincaraiz.com.co/apartamento-en-venta-en-buenos-aires-bello/193274981
+bello,Bello,Bello,225000000,40,2,1,1,Usado,1 a 8 años,3,,,Apartamento,2026-10-26,https://www.fincaraiz.com.co/apartamento-en-venta-en-bello/194455689
+bello,Bello,Bellavista,185000000,41,2,1,1,Usado,1 a 8 años,3,,18,Apartamento,2026-10-03,https://www.fincaraiz.com.co/apartamento-en-venta-en-bellavista-bello/194352325
+bello,Bello,La Navarra,220000000,45,1,1,1,Usado,1 a 8 años,3,,3,Apartamento,2026-11-23,https://www.fincaraiz.com.co/apartamento-en-venta-en-la-navarra-bello/194644853
+bello,Bello,La gabriela,190000000,40,2,1,1,Usado,1 a 8 años,1,,,Apartamento,2026-09-11,https://www.fincaraiz.com.co/apartamento-en-venta-en-la-gabriela-bello/194242915
+bello,Bello,Bello,200000000,54,3,2,1,Usado,1 a 8 años,3,,7,Apartamento,2026-12-04,https://www.fincaraiz.com.co/apartamento-en-venta-en-bello/194707007
+bello,Bello,Villas del sol,230000000,55,3,2,1,Usado,9 a 15 años,3,$ 250.000,11,Apartamento,2026-09-14,https://www.fincaraiz.com.co/apartamento-en-venta-en-villas-del-sol-bello/194252646
+bello,Bello,Villas del sol,230000000,55,3,1,1,Buen estado,9 a 15 años,,,,Apartamento,2026-02-17,https://www.fincaraiz.com.co/apartamento-en-venta-en-villas-del-sol-bello/193403159
+bello,Bello,Barrio Cabañas,250000000,43,1,1,1,Excelente estado,menor a 1 año,,$ 30.000,,Apartamento,2026-11-24,https://www.fincaraiz.com.co/apartamento-en-venta-en-barrio-cabanas-bello/194651242
+bello,Bello,Bello horizonte,245000000,45,2,1,1,Usado,1 a 8 años,3,,,Apartamento,2026-12-04,https://www.fincaraiz.com.co/apartamento-en-venta-en-bello-horizonte-bello/194706727
+bello,Bello,Urbanizacion peña verde,250000000,48,3,2,1,Buen estado,1 a 8 años,,$ 216.844,,Apartamento,2026-05-14,https://www.fincaraiz.com.co/apartamento-en-venta-en-urbanizacion-pena-verde-bello/193751857
+bello,Bello,Buenos aires,230000000,63,3,2,1,Usado,menor a 1 año,3,,,Apartamento,2026-08-28,https://www.fincaraiz.com.co/apartamento-en-venta-en-buenos-aires-bello/194179591
+bello,Bello,Bello,238000000,53,2,2,1,Usado,1 a 8 años,3,,6,Apartamento,2026-12-04,https://www.fincaraiz.com.co/apartamento-en-venta-en-bello/194706956
+bello,Bello,Villas del sol,230000000,55,3,1,1,Usado,9 a 15 años,3,,,Apartamento,2025-11-17,https://www.fincaraiz.com.co/apartamento-en-venta-en-villas-del-sol-bello/193106640
+bello,Bello,Bello,187000000,41,2,1,1,Usado,1 a 8 años,2,$ 170.000,18,Apartamento,2026-10-01,https://www.fincaraiz.com.co/apartamento-en-venta-en-bello/194342956
+bello,Copacabana,Machado,250000000,53,2,2,1,Usado,menor a 1 año,3,,,Apartamento,2026-08-05,https://www.fincaraiz.com.co/apartamento-en-venta-en-machado-copacabana/194079451
+bello,Bello,Barrio Cabañas,230000000,65,3,2,1,Buen estado,más de 30 años,,,,Apartamento,2026-01-19,https://www.fincaraiz.com.co/apartamento-en-venta-en-barrio-cabanas-bello/193288785
+bello,Bello,La primavera,240000000,60,3,2,1,A estrenar,1 a 8 años,2,,,Apartamento,2025-07-02,https://www.fincaraiz.com.co/apartamento-en-venta-en-la-primavera-bello/192592834
+bello,Bello,Niquia,228000000,58,2,2,1,Usado,9 a 15 años,3,,,Apartamento,2026-06-17,https://www.fincaraiz.com.co/apartamento-en-venta-en-niquia-bello/193884691
+bello,Bello,Bello,4000000,80,3,2,1,Excelente estado,,4,,,Apartamento,2026-12-01,https://www.fincaraiz.com.co/apartamento-en-venta-en-bello/194688953
+bello,Bello,Niquia,230000000,35,2,1,1,Usado,1 a 8 años,3,,,Apartamento,2025-08-20,https://www.fincaraiz.com.co/apartamento-en-venta-en-niquia-bello/192771417
+copacabana,Copacabana,Machado,225601000,55,2,1,1,Usado,menor a 1 año,3,,,Apartamento,2026-10-15,https://www.fincaraiz.com.co/apartamento-en-venta-en-machado-copacabana/194406027
+copacabana,Copacabana,Machado,230000000,61,3,2,1,,1 a 8 años,3,$ 195.000,,Apartamento,2020-11-20,https://www.fincaraiz.com.co/apartamento-en-venta-en-machado-copacabana/5896867
+itagui,Itaguí,Santa maria no. 3,25000000,15,0,,1,Usado,1 a 8 años,3,,,Apartamento,2026-07-28,https://www.fincaraiz.com.co/apartamento-en-venta-en-santa-maria-no-3-itagui/194045664
+envigado,Envigado,Camino Verde,204000000,60,2,2,1,Usado,,5,,18,Apartamento,2026-11-26,https://www.fincaraiz.com.co/apartamento-en-venta-en-camino-verde-envigado/194665407
+envigado,Envigado,Loma del Esmeraldal,5500000,97,2,3,1,,1 a 8 años,6,,,Apartamento,2024-06-13,https://www.fincaraiz.com.co/apartamento-en-venta-en-loma-del-esmeraldal-envigado/10979667
+envigado,Envigado,Envigado,0,60,1,2,1,,1 a 8 años,4,,,Apartamento,2023-09-11,https://www.fincaraiz.com.co/apartamento-en-venta-en-envigado/8232747
+sabaneta,Sabaneta,Pan de azucar,2900000,68,3,2,1,Usado,menor a 1 año,3,,,Apartamento,2025-11-10,https://www.fincaraiz.com.co/apartamento-en-venta-en-pan-de-azucar-sabaneta/193081505
+sabaneta,Sabaneta,San jose,690000,90,0,2,1,A estrenar,,4,$ 380.000,16,Apartamento,2026-08-02,https://www.fincaraiz.com.co/apartamento-en-venta-en-san-jose-sabaneta/194064455
+la-estrella,La estrella,La Tablaza,250000000,47,2,1,1,Usado,1 a 8 años,3,$ 190.000,8,Apartamento,2025-09-04,https://www.fincaraiz.com.co/apartamento-en-venta-en-la-tablaza-la-estrella/192834795
+la-estrella,La estrella,La Tablaza,250000000,50,2,2,1,Usado,1 a 8 años,3,$ 180.000,,Apartamento,2026-10-19,https://www.fincaraiz.com.co/apartamento-en-venta-en-la-tablaza-la-estrella/194422120
+la-estrella,La estrella,La Tablaza,245000000,38,2,1,1,Usado,1 a 8 años,3,$ 220.000,5,Apartamento,2026-09-10,https://www.fincaraiz.com.co/apartamento-en-venta-en-la-tablaza-la-estrella/194236409
+la-estrella,La estrella,La estrella,245000000,52,2,1,1,Usado,1 a 8 años,3,$ 25.000,,Apartamento,2026-11-03,https://www.fincaraiz.com.co/apartamento-en-venta-en-la-estrella/194499957
+caldas,Caldas,Caldas,185000000,60,3,1,1,Usado,,3,,1,Apartamento,2026-11-24,https://www.fincaraiz.com.co/apartamento-en-venta-en-caldas/194657172
+caldas,Caldas,La primavera,115000000,44,2,2,1,Usado,,3,,4,Apartamento,2026-09-16,https://www.fincaraiz.com.co/apartamento-en-venta-en-la-primavera-caldas/194268413
+caldas,Caldas,La primavera,240000000,42,3,1,1,Usado,,2,$ 138.000,,Apartamento,2026-12-04,https://www.fincaraiz.com.co/apartamento-en-venta-en-la-primavera-caldas/194706373
+caldas,Caldas,Caldas,250000000,49,3,2,1,Buen estado,menor a 1 año,,$ 180.000,,Apartamento,2026-06-18,https://www.fincaraiz.com.co/apartamento-en-venta-en-caldas/193887735
+caldas,Caldas,Primavera,249500000,50,2,2,1,Usado,,3,,9,Apartamento,2026-02-20,https://www.fincaraiz.com.co/apartamento-en-venta-en-primavera-caldas/193417979
+caldas,Caldas,Caldas,235000000,48,2,1,1,Usado,,4,$ 285.000,,Apartamento,2026-09-22,https://www.fincaraiz.com.co/apartamento-en-venta-en-caldas/194292314
+rionegro,Marinilla,El rosal,240000000,44,2,2,1,Buen estado,1 a 8 años,,,,Apartamento,2025-01-17,https://www.fincaraiz.com.co/apartamento-en-venta-en-el-rosal-marinilla/191890647
+rionegro,Rionegro,Alto del medio,230000000,54,3,2,1,Buen estado,,,$ 280.000,,Apartamento,2025-03-05,https://www.fincaraiz.com.co/apartamento-en-venta-en-alto-del-medio-rionegro/192102688
+rionegro,Rionegro,Rionegro,245000000,50,2,2,1,Usado,1 a 8 años,3,,,Apartamento,2026-11-26,https://www.fincaraiz.com.co/apartamento-en-venta-en-rionegro/194671335
+rionegro,Marinilla,Rionegro,250000000,48,2,2,1,,,3,$ 250.000,2,Apartamento,2024-01-26,https://www.fincaraiz.com.co/apartamento-en-venta-en-rionegro-marinilla/10502030
+rionegro,Rionegro,Rionegro,250000000,57,2,2,1,Usado,,3,$ 199.000,,Apartamento,2025-09-12,https://www.fincaraiz.com.co/apartamento-en-venta-en-rionegro/192866639
+rionegro,Rionegro,Rionegro,250000000,50,2,2,1,Usado,1 a 8 años,4,,,Apartamento,2026-11-04,https://www.fincaraiz.com.co/apartamento-en-venta-en-rionegro/194501391
+rionegro,Rionegro,El rosal,250000000,48,2,2,1,Excelente estado,1 a 8 años,3,$ 140.000,5,Apartamento,2024-02-11,https://www.fincaraiz.com.co/apartamento-en-venta-en-el-rosal-rionegro/10576839
+rionegro,Rionegro,Rionegro,245000000,49,2,2,1,Usado,,3,,4,Apartamento,2025-07-15,https://www.fincaraiz.com.co/apartamento-en-venta-en-rionegro/192641260
+marinilla,Marinilla,La industrial,240000000,40,2,1,1,Usado,1 a 8 años,3,,2,Apartamento,2026-10-22,https://www.fincaraiz.com.co/apartamento-en-venta-en-la-industrial-marinilla/194441001
+la-ceja,La ceja,La ceja,230000000,51,2,2,1,Usado,1 a 8 años,3,,,Apartamento,2026-10-26,https://www.fincaraiz.com.co/apartamento-en-venta-en-la-ceja/194457281
+la-ceja,La ceja,La ceja,225000000,51,2,2,1,Usado,1 a 8 años,3,$ 50.000,,Apartamento,2026-11-27,https://www.fincaraiz.com.co/apartamento-en-venta-en-la-ceja/194673291
+san-jeronimo,San Jerónimo,Veliguarin,235000000,5,1,1,1,Usado,1 a 8 años,5,$ 390.000,4,Apartamento,2026-11-26,https://www.fincaraiz.com.co/apartamento-en-venta-en-veliguarin-san-jeronimo/194666923
+santa-fe-de-antioquia,Santafe de antioquia,Santafe de antioquia,245000000,50,1,1,1,Usado,9 a 15 años,4,$ 295.000,,Apartamento,2025-05-06,https://www.fincaraiz.com.co/apartamento-en-venta-en-santafe-de-antioquia/192354151
+santa-fe-de-antioquia,Santafe de antioquia,Santafe de antioquia,250000000,48,1,1,1,Usado,1 a 8 años,4,$ 260.000,,Apartamento,2025-05-06,https://www.fincaraiz.com.co/apartamento-en-venta-en-santafe-de-antioquia/192354008
+santa-fe-de-antioquia,Santafe de antioquia,Santafe de antioquia,540000,76,2,2,1,Usado,1 a 8 años,4,$ 503.000,,Apartamento,2026-12-04,https://www.fincaraiz.com.co/apartamento-en-venta-en-santafe-de-antioquia/194707163
